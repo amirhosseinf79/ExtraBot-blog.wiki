@@ -5,13 +5,6 @@ An Iranian Music Bot :)<br>
 Thank you for reading this toturial.<br>
 if you have any problem of using app contact me on [Instagram](https://instagram.com/amirhosseinf79)<br>
 
-## Sections
-- [Invite Link](#invite-link)
-  - [Important](#important)
-- [Features](#features)
-- [Commands](#commands)
-- [Premium](#premium)
-
 ## Features
 1. Play Music from Spotify, **YouTube** & SoundCloud
 2. Auto Play similar music when playlist ends
