@@ -30,6 +30,7 @@ You can control music fully by reaction engine but here are some commands can he
 **-shuffle**: Shuffle current active playlist<br>
 **-s**: Clear current active playlist<br>
 **-n**: Skip current song<br>
+**-b**: back to previous song
 **-p/-r**: Pause/Resume current song<br>
 **-l**: Make current song loop Enabled/Disabled<br>
 **-song**: Get current song playing time
