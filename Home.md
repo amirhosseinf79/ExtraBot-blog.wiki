@@ -14,24 +14,25 @@ If you have any problem of using app contact me on [Instagram](https://instagram
 
 ## Commands
 ***Common Commands:***<br>
-**-help**: Bot Simple help.<br>
-**-setup**: Create Special music channel to control Extra Music.<br>
+**-setup**: Create Special music channel to control Extra Music<br>
 <br>
-**-ping**: Get bot Latency Status.<br>
-**-f [playlist_url]**: Add a playlist to your favourite.<br>
-**-d [yt|sp|sc]**: Delete a special playlist from your favourites.<br>
-**-rand [truth]**: Get a random question for Truth or date game.<br>
+**-autoplay**: Toggle Smart AutoPlay On/Off<br>
+**-seek [mm:ss|ss]**: seek current song to special time<br>
+<br>
+**-ping**: Get bot Latency Status<br>
+**-f [playlist_url]**: Add a playlist to your favourite<br>
+**-d [yt|sp|sc]**: Delete a special playlist from your favourites<br>
+**-rand [truth]**: Get a random question for Truth or date game<br>
 <br>
 ***Music Controllers:***<br>
 You can control music fully by reaction engine but here are some commands can help you:<br>
-**-queue**: Get Current active playlist.<br>
-**-shuffle**: Shuffle current active playlist.<br>
-**-s**: Clear current active playlist.<br>
-**-n**: Skip current song.<br>
-**-p/-r**: Pause/Resume current song.<br>
-**-l**: Make current song loop Enabled/Disabled.<br>
-**-seek [mm:ss|ss]**: seek current song to special time.<br>
-**-song**: Get current song playing time.
+**-queue**: Get Current active playlist<br>
+**-shuffle**: Shuffle current active playlist<br>
+**-s**: Clear current active playlist<br>
+**-n**: Skip current song<br>
+**-p/-r**: Pause/Resume current song<br>
+**-l**: Make current song loop Enabled/Disabled<br>
+**-song**: Get current song playing time
 
 ## Premium
 I have no plan for making bot premium yet :)
